@@ -1,0 +1,27 @@
+{
+  "Delivery": {
+    "junior": "Completes narrowly-defined tasks. Tests work following relevant examples. Participates in team planning and is learning to estimate work.",
+    "career": "Estimates accurate timelines and delivers at a steady pace. Ships complete solutions in small, safe patches. Identifies tradeoffs and negotiates them.",
+    "senior": "Roadmaps large tracks of work with reliable estimates. Takes responsibility for plans and communicates progress. Surfaces how multiple projects intersect to ensure smooth releases."
+  },
+  "Domain Expertise": {
+    "junior": "Asks questions to support continuous learning. Learns from research and those around them. Seizes opportunities to increase knowledge.",
+    "career": "Understands technical concepts to do the job effectively. Has in-depth knowledge of immediate systems and some of adjacent systems. Understands why work matters to the business.",
+    "senior": "Uses specialized knowledge and business acumen to ensure projects succeed. Has strong opinions on building software but remains adaptable. Shares knowledge with teammates. Follows industry trends and applies them."
+  },
+  "Problem Solving": {
+    "junior": "Debugs familiar code easily and unfamiliar code with some effort. Recognizes when to reach out for help. Plans approach before starting tasks. Treats each task as a learning opportunity.",
+    "career": "Uses data and engineering principles to inform decisions. Learning to break down large problems into smaller ones. Has strong debugging skills in unfamiliar code.",
+    "senior": "Identifies and solves issues even outside their domain. Uses data and proofs of concept for creative solutions. Breaks down complex problems and helps others do the same. Makes decisions involving many factors with broad implications."
+  },
+  "Communication": {
+    "junior": "Articulates questions clearly. Learning to collaborate with team members in various roles. Writes documentation when learning something new.",
+    "career": "Regularly writes clear documentation. Collaborates well as both mentor and mentee. Clarifies vague requirements by asking the right questions. Receives constructive criticism well and makes space for colleagues.",
+    "senior": "Written communication is concise and clear. Extracts core issues from discussions quickly. Explains technical concepts with patience, adjusting for the audience. Adept at giving and receiving feedback. Attentive and empathetic listener."
+  },
+  "Leadership": {
+    "junior": "Accepts direction and guidance. Is transparent about what they need help with. Seeks feedback often.",
+    "career": "Identifies problems and proposes solutions. Self-motivated on team projects. Takes on small leadership roles like mentoring. Helps create a safe environment for others to grow.",
+    "senior": "Takes action on problems without a clear owner. Inspires and motivates others. Is decisive and turns ideas into meaningful tracks of work. Generous with time, fosters an environment where people feel comfortable asking questions."
+  }
+}
